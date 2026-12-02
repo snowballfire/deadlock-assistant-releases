@@ -57,3 +57,16 @@
 Deadlock Assistant is a Windows desktop companion for *Deadlock*. Plan hero builds before a match, track camps and objectives on the minimap, and hear voice reminders while playing. Choose **纯净模式** for manual timers or **完整助手** for the in-game overlay. The default overlay shortcut is **Alt + D**.
 
 Versions 1.1.0.5 and later can check for updates in the app. If you use 1.1.0 or earlier, run the latest installer once to upgrade.
+
+## 项目维护与支持
+
+活锁小助手目前可免费下载。每次游戏更新后，我们还要重新核对地图点位、野怪计时和语音提醒。如果你想帮我们分担这些维护成本，可以通过爱发电自愿赞助。今后如果支持方式有变化，我们会提前说明具体安排，以及对玩家使用的影响。
+
+**听雪的社区与主页**
+
+- [抖音主页](https://v.douyin.com/rqGXEtG7X38)
+- [B 站主页](https://space.bilibili.com/4736913)
+
+**[在爱发电支持听雪](https://afdian.com/a/snowballball)**，也可以直接扫描下方二维码。
+
+<a href="https://afdian.com/a/snowballball"><img src="media/afdian-tingxue.jpg" alt="听雪的爱发电赞助二维码" width="300"></a>
