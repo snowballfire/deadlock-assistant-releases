@@ -52,7 +52,11 @@ Check that you selected **完整助手** and that Settings and Overlay shows the
 
 ## Maintenance and support
 
-Deadlock Assistant is currently free to download. After a game update, we recheck map positions, camp timers and voice alerts. If you’d like to help cover that work, you can make a voluntary contribution through Afdian. We’ll announce any changes to how the project is supported in advance and explain what they mean for players.
+Deadlock Assistant is currently free to download. After each game update, I recheck map positions, camp timers and voice alerts. I’m also working on more advanced features, including a way to practice routes around the map. Route training is still in development.
+
+To help cover ongoing maintenance costs, I may introduce ads, provided they don’t interfere with using the assistant or interrupt a match. I’m also considering a one-time purchase option for players overseas. I’ll share the details before any changes take effect.
+
+If you’d like to support development, you can make a voluntary contribution through Afdian. Building and maintaining these tools takes time. Thanks for your patience, and for trying the assistant, reporting issues and supporting the project.
 
 **Community and creator links**
 
