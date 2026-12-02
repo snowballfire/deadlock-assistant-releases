@@ -2,7 +2,7 @@
 
 # 活锁小助手 · Deadlock Assistant
 
-**[下载 Windows 64 位正式版 ↓](https://github.com/snowballfire/deadlock-assistant-releases/releases/latest/download/DeadlockAssistant-win-x64.exe)**　·　[版本记录](https://github.com/snowballfire/deadlock-assistant-releases/releases)　·　[English](#english)
+**[下载 Windows 64 位正式版 ↓](https://github.com/snowballfire/deadlock-assistant-releases/releases/latest/download/DeadlockAssistant-win-x64.exe)**　·　[版本记录](https://github.com/snowballfire/deadlock-assistant-releases/releases)　·　[<kbd>English · Full guide</kbd>](README.en.md)
 
 清完一处大野，想知道什么时候再回来？活锁小助手可以把剩余时间放在游戏小地图旁，也可以在刷新前用语音提醒你。局外可以查装备、编排出装，进局后用浮窗看下一件要买什么。
 
@@ -51,6 +51,8 @@
 先确认已进入完整助手，在「设置与浮窗」查看桥接是否已连接游戏。若标签与地图点位错开，到地图计时设置检查阵营视角、浮层位置和缩放。反馈时附上助手版本、游戏模式和含游戏时钟的小地图截图，便于定位。
 
 ## English
+
+[Read the full guide in English →](README.en.md)
 
 **[Download the latest Windows x64 installer ↓](https://github.com/snowballfire/deadlock-assistant-releases/releases/latest/download/DeadlockAssistant-win-x64.exe)** · [Release history](https://github.com/snowballfire/deadlock-assistant-releases/releases)
 
