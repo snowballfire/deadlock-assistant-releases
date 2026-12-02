@@ -64,6 +64,8 @@ Versions 1.1.0.5 and later can check for updates in the app. If you use 1.1.0 or
 
 **听雪的社区与主页**
 
+- QQ 群：在 QQ 搜索群号 **754919401** 加入。
+- [加入 Discord 服务器](https://discord.gg/AvqVJ8Zpu)
 - [抖音主页](https://v.douyin.com/rqGXEtG7X38)
 - [B 站主页](https://space.bilibili.com/4736913)
 
