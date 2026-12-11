@@ -54,7 +54,8 @@
 
 [Read the full guide in English →](README.en.md)
 
-**[Download the latest Windows x64 installer ↓](https://github.com/snowballfire/deadlock-assistant-releases/releases/latest/download/DeadlockAssistant-win-x64.exe)** · [Release history](https://github.com/snowballfire/deadlock-assistant-releases/releases)
+
+**[[Download the latest Windows x64 installer ↓]](https://github.com/snowballfire/deadlock-assistant-releases/releases/download/v1.1.0.89/DeadlockAssistant-win-x64.exe)**　·　[版本记录](https://github.com/snowballfire/deadlock-assistant-releases/releases)　·　[<kbd>English · Full guide</kbd>](README.en.md)
 
 Deadlock Assistant is a Windows desktop companion for *Deadlock*. Plan hero builds before a match, track camps and objectives on the minimap, and hear voice reminders while playing. Choose **纯净模式** for manual timers or **完整助手** for the in-game overlay. The default overlay shortcut is **Alt + D**.
 
